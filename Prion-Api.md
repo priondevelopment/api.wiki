@@ -1,0 +1,1 @@
+The Prion Api is a pre-configured Api authentication package that manages api credentials/tokens. It include middleware to protect your routes with tokens. The tokens allow for internal (inside the company) and external (client) connections. 
