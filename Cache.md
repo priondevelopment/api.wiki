@@ -1,3 +1,3 @@
-Token caching is handled by [ApiTraits](https://github.com/priondevelopment/api/blob/master/src/Traits/ApiTraits.php). If caching is turned on in the config, the tokens are automatically cached when they are created and recached when they are updated.
+Model caching is handled by [CacheTrait](https://github.com/priondevelopment/api/blob/master/src/Traits/CacheTrait.php). If caching is turned on in the config, models can be cached. When creating or updating tokens/credentials/permissions, the cache is automatically updated.
 
-Credentials caching is also handled by [ApiTraits](https://github.com/priondevelopment/api/blob/master/src/Traits/ApiTraits.php). If caching is enabled, the credentials are automatically cache when they are created and recached when they are updated.
+We can also run a job to clear the cache for expired credentials and tokens.
